@@ -1004,7 +1004,7 @@ An <span class="stixtype">external-reference</span> to ACME Threat Intel’s rep
     {
       "source_name": "ACME Threat Intel",
       "description": "Threat report",
-      "url": "http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf"
+      "url": "https://example.com/reports/IR-007-slate-almanac.pdf"
     }
   ],
   ...
@@ -1283,12 +1283,12 @@ Resolving a reference is the process of identifying all of the objects in an obs
 {
   "0": {
     "type": "ipv4-addr",
-    "value": "1.2.3.4",
+    "value": "203.0.113.4",
     "belongs_to_refs": ["3"]
   },
   "1": {
     "type": "ipv4-addr",
-    "value": "2.3.4.5"
+    "value": "203.0.113.5"
   },
   "2": {
     "type": "network-traffic",
@@ -1411,7 +1411,7 @@ The JSON MTI serialization uses the JSON String type \[[RFC8259](#rfc8259)\], wh
 ```JSON
 {
   ...
-  "name": "The Black Vine Cyberespionage Group",
+  "name": "TA-700 Obsidian Jackal",
   ...
 }
 ```
@@ -2589,7 +2589,7 @@ Relationships are not restricted to those listed below. Relationships can be cre
     "created_by_ref": "identity--f431f809-377b-45e0-aa1c-6a4751cae5ff",
     "created": "2016-04-06T20:07:09.000Z",
     "modified": "2016-04-06T20:07:09.000Z",
-    "name": "Poison Ivy",
+    "name": "Vellum Tide",
     ...
   }
 ]
@@ -2982,8 +2982,8 @@ Relationships are not restricted to those listed below. Relationships can be cre
   "created_by_ref": "identity--a463ffb3-1bd9-4d94-b02d-74e4f1658283",
   "created": "2015-12-21T19:59:11.000Z",
   "modified": "2015-12-21T19:59:11.000Z",
-  "name": "The Black Vine Cyberespionage Group",
-  "description": "A simple collection of Black Vine Cyberespionage Group attributed intel",
+  "name": "TA-700 Obsidian Jackal",
+  "description": "A simple collection of intel attributed to TA-700 Obsidian Jackal",
   "context": "suspicious-activity",
   "object_refs": [
     "indicator--26ffb872-1dd9-446e-b6f5-d58527e5b5d2",
@@ -4003,8 +4003,8 @@ Relationships are not restricted to those listed below. Relationships can be cre
     "created": "2016-04-06T20:03:48.000Z",
     "modified": "2016-04-06T20:03:48.000Z",
     "indicator_types": ["malicious-activity"],
-    "name": "Poison Ivy Malware",
-    "description": "This file is part of Poison Ivy",
+    "name": "Vellum Tide Malware",
+    "description": "This file is part of Vellum Tide",
     "pattern": "[ file:hashes.'SHA-256' = '4bac27393bdd9777ce02453256c5577cd02275510b2227f473d03f533924f877' ]",
     "pattern_type": "stix",
     "valid_from": "2016-01-01T00:00:00Z"
@@ -4028,7 +4028,7 @@ Relationships are not restricted to those listed below. Relationships can be cre
     "created": "2016-04-06T20:07:09.000Z",
     "modified": "2016-04-06T20:07:09.000Z",
     "created_by_ref": "identity--f431f809-377b-45e0-aa1c-6a4751cae5ff",
-    "name": "Poison Ivy",
+    "name": "Vellum Tide",
     "malware_types": ["trojan"]
   }
 ]
@@ -4266,7 +4266,7 @@ Relationships are not restricted to those listed below. Relationships can be cre
     "id":"infrastructure--38c47d93-d984-4fd9-b87b-d69d0841628d",
     "created":"2016-05-07T11:22:30.000Z",
     "modified":"2016-05-07T11:22:30.000Z",
-    "name":"Poison Ivy C2",
+    "name":"Vellum Tide C2",
     "infrastructure_types": ["command-and-control"]
   },
   {
@@ -4289,7 +4289,7 @@ Relationships are not restricted to those listed below. Relationships can be cre
     "malware_types":[
       "remote-access-trojan"
     ],
-    "name": "Poison Ivy"
+    "name": "Vellum Tide"
   },
   {
     "type": "relationship",
@@ -4321,7 +4321,7 @@ Relationships are not restricted to those listed below. Relationships can be cre
     "type": "ipv4-addr",
     "spec_version": "2.2",
     "id": "ipv4-addr--055987b7-7d94-5326-8e20-c3dad8241976",
-    "value": "198.52.200.4"
+    "value": "198.51.100.4"
   }
 ]
 ```
@@ -4981,7 +4981,7 @@ Rather, it is meant to state that the malware instance or family is able to subv
     <td><a class="stixtype" href="#malware">malware</a></td>
     <td><span class="stixliteral">variant-of</span></td>
     <td><a class="stixtype" href="#malware">malware</a></td>
-    <td>This Relationship is used to document that one malware instance or family is a variant of another malware instance or family.<br /><br />Only the following uses of this relationship are valid:<br /><br />Malware instance → Malware family: a Malware instance is a variant of a Malware family. For example, a particular Zeus version 2 sample is a variant of the broader Zeus family.<br /><br />Malware family → Malware family: a Malware family is a variant of another Malware family. For example, the Gameover Zeus family is a variant of the broader Zeus family.<br /><br />Malware instance → Malware instance: a Malware instance is a variant of another Malware instance. For example, a particular Cryptolocker instance that is based on an another Cryptolocker instance with minor changes.<br /><br />Malware family → Malware instance: this relationship <strong>MUST NOT</strong> be used as it is not semantically valid.</td>
+    <td>This Relationship is used to document that one malware instance or family is a variant of another malware instance or family.<br /><br />Only the following uses of this relationship are valid:<br /><br />Malware instance → Malware family: a Malware instance is a variant of a Malware family. For example, a particular Mint Quarry version 2 sample is a variant of the broader Mint Quarry family.<br /><br />Malware family → Malware family: a Malware family is a variant of another Malware family. For example, the Mint Quarry Loop family is a variant of the broader Mint Quarry family.<br /><br />Malware instance → Malware instance: a Malware instance is a variant of another Malware instance. For example, a particular Garnet Due instance that is based on another Garnet Due instance with minor changes.<br /><br />Malware family → Malware instance: this relationship <strong>MUST NOT</strong> be used as it is not semantically valid.</td>
   </tr>
 </table>
 
@@ -5042,8 +5042,8 @@ Rather, it is meant to state that the malware instance or family is able to subv
   "id": "malware--0c7b5b88-8ff7-4a4d-aa9d-feb398cd0061",
   "created": "2016-05-12T08:17:27.000Z",
   "modified": "2016-05-12T08:17:27.000Z",
-  "name": "Cryptolocker",
-  "description": "A variant of the cryptolocker family",
+  "name": "Garnet Due",
+  "description": "A variant of the Garnet Due family",
   "malware_types": ["ransomware"],
   "is_family": false
 }
@@ -5911,7 +5911,7 @@ Relationships are not restricted to those listed below. Relationships can be cre
   "created_by_ref": "identity--a463ffb3-1bd9-4d94-b02d-74e4f1658283",
   "created": "2015-12-21T19:59:11.000Z",
   "modified": "2015-12-21T19:59:11.000Z",
-  "name": "The Black Vine Cyberespionage Group",
+  "name": "IR-007 Slate Almanac in review",
   "description": "A simple report with an indicator and campaign",
   "published": "2016-01-20T17:00:00.000Z",
   "report_types": ["campaign"],
@@ -5945,7 +5945,7 @@ Relationships are not restricted to those listed below. Relationships can be cre
       "created_by_ref": "identity--a463ffb3-1bd9-4d94-b02d-74e4f1658283",
       "created": "2015-12-21T19:59:11.000Z",
       "modified": "2016-05-21T19:59:11.000Z",
-      "name": "The Black Vine Cyberespionage Group",
+      "name": "IR-007 Slate Almanac in review",
       "description": "A simple report with an indicator and campaign",
       "published": "2016-01-20T17:00:00.000Z",
       "report_types": ["campaign"],
@@ -7965,7 +7965,7 @@ One of <strong>body</strong> OR <strong>body_raw_ref MUST</strong> be included.
     "id": "email-message--1ad5d678-0d09-5ed2-b23f-db3b297baee6",
     "is_multipart": true,
     "received_lines": [
-      "from mail.example.com ([198.51.100.3]) by smtp.gmail.com with ESMTPSA id q23sm23309939wme.17.2016.07.19.07.20.32 (version=TLS1_2 cipher=ECDHE-RSA-AES128-GCM-SHA256 bits=128/128); Tue, 19 Jul 2016 07:20:40 -0700 (PDT)"
+      "from mail.example.com ([198.51.100.3]) by smtp.example.net with ESMTPSA id q23sm23309939wme.17.2016.07.19.07.20.32 (version=TLS1_2 cipher=ECDHE-RSA-AES128-GCM-SHA256 bits=128/128); Tue, 19 Jul 2016 07:20:40 -0700 (PDT)"
     ],
     "content_type": "multipart/mixed",
     "date": "2016-06-19T14:20:40.000Z",
@@ -11060,10 +11060,10 @@ Note that the use of the term "extensions" in this context refers to the X.509 v
   "type": "x509-certificate",
   "spec_version": "2.2",
   "id": "x509-certificate--bf86f034-2390-54d7-8426-d08433db3fbe",
-  "issuer": "C=ZA, ST=Western Cape, L=Cape Town, O=Thawte Consulting cc, OU=Certification Services Division, CN=Thawte Server CA/emailAddress=server-certs@thawte.com",
+  "issuer": "C=US, ST=Example State, L=Example City, O=Example CA, OU=Certification Services Division, CN=Example Server CA/emailAddress=server-certs@example.com",
   "validity_not_before": "2016-03-12T12:00:00Z",
   "validity_not_after": "2016-08-21T12:00:00Z",
-  "subject": "C=US, ST=Maryland, L=Pasadena, O=Brent Baccala, OU=FreeSoft, CN=www.freesoft.org/emailAddress=baccala@freesoft.org",
+  "subject": "C=US, ST=Example State, L=Example City, O=Example Org, OU=Web Services, CN=www.example.org/emailAddress=webmaster@example.org",
   "serial_number": "36:f7:d4:32:f4:ab:70:ea:d3:ce:98:6e:ea:99:93:49:32:0a:b7:06"
 }
 ```
@@ -11075,10 +11075,10 @@ Note that the use of the term "extensions" in this context refers to the X.509 v
   "type":"x509-certificate",
   "spec_version": "2.2",
   "id": "x509-certificate--5adb038a-160d-5d1c-826e-bde4926a0d2d",
-  "issuer":"C=ZA, ST=Western Cape, L=Cape Town, O=Thawte Consulting cc, OU=Certification Services Division, CN=Thawte Server CA/emailAddress=server-certs@thawte.com",
+  "issuer":"C=US, ST=Example State, L=Example City, O=Example CA, OU=Certification Services Division, CN=Example Server CA/emailAddress=server-certs@example.com",
   "validity_not_before":"2016-03-12T12:00:00Z",
   "validity_not_after":"2016-08-21T12:00:00Z",
-  "subject":"C=US, ST=Maryland, L=Pasadena, O=Brent Baccala, OU=FreeSoft, CN=www.freesoft.org/emailAddress=baccala@freesoft.org",
+  "subject":"C=US, ST=Example State, L=Example City, O=Example Org, OU=Web Services, CN=www.example.org/emailAddress=webmaster@example.org",
   "serial_number": "02:08:87:83:f2:13:58:1f:79:52:1e:66:90:0a:02:24:c9:6b:c7:dc",
   "x509_v3_extensions":{
     "basic_constraints":"critical,CA:TRUE, pathlen:0",
@@ -11090,7 +11090,7 @@ Note that the use of the term "extensions" in this context refers to the X.509 v
     "authority_key_identifier":"keyid,issuer",
     "subject_alternative_name":"email:my@other.address,RID:1.2.3.4",
     "issuer_alternative_name":"issuer:copy",
-    "crl_distribution_points":"URI:http://myhost.com/myca.crl",
+    "crl_distribution_points":"URI:http://ca.example.com/exampleca.crl",
     "inhibit_any_policy":"2",
     "private_key_usage_period_not_before":"2016-03-12T12:00:00Z",
     "private_key_usage_period_not_after":"2018-03-12T12:00:00Z",
@@ -11834,8 +11834,8 @@ This example adds the properties **rank** and **toxicity** to the <span class="s
     "id": "indicator--e97bfccf-8970-4a3c-9cd1-5b5b97ed5d0c",
     "created": "2014-02-20T09:16:08.989000Z",
     "modified": "2014-02-20T09:16:08.989000Z",
-    "name": "File hash for Poison Ivy variant",
-    "description": "This file hash indicates that a sample of Poison Ivy is present.",
+    "name": "File hash for Vellum Tide variant",
+    "description": "This file hash indicates that a sample of Vellum Tide is present.",
     "labels": [
       "malicious-activity"
     ],
@@ -11884,8 +11884,8 @@ This example is similar to the previous example, but uses the <span class="stixt
     "id": "indicator--66a63e16-92d7-4b2f-bd3d-21540d6b3fc7",
     "created": "2014-02-20T09:16:08.989000Z",
     "modified": "2014-02-20T09:16:08.989000Z",
-    "name": "File hash for Poison Ivy variant",
-    "description": "This file hash indicates that a sample of Poison Ivy is present.",
+    "name": "File hash for Vellum Tide variant",
+    "description": "This file hash indicates that a sample of Vellum Tide is present.",
     "labels": [
       "malicious-activity"
     ],
@@ -11954,8 +11954,8 @@ In this example, the extension introduces a new SDO, SCO, and some properties to
     "id": "indicator--50a77dab-ccc6-439c-b142-92786c394b43",
     "created": "2014-02-20T09:16:08.989000Z",
     "modified": "2014-02-20T09:16:08.989000Z",
-    "name": "File hash for Poison Ivy variant",
-    "description": "This file hash indicates that a sample of Poison Ivy is present.",
+    "name": "File hash for Vellum Tide variant",
+    "description": "This file hash indicates that a sample of Vellum Tide is present.",
     "labels": [
       "malicious-activity"
     ],
@@ -12027,8 +12027,8 @@ STIX Bundle Object is not a STIX Object and **MUST NOT** have any relationships 
       "created": "2016-04-29T14:09:00.000Z",
       "modified": "2016-04-29T14:09:00.000Z",
       "object_marking_refs": ["marking-definition--089a6ecb-cc15-43cc-9494-767639779123"],
-      "name": "Poison Ivy Malware",
-      "description": "This file is part of Poison Ivy",
+      "name": "Vellum Tide Malware",
+      "description": "This file is part of Vellum Tide",
       "pattern": "[file:hashes.'SHA-256' = 'aec070645fe53ee3b3763059376134f058cc337247c978add178b6ccdfb0019f']"
     }
   ]
@@ -12717,7 +12717,7 @@ AND [file:hashes.'SHA-256' = 'aec070645fe53ee3b3763059376134f058cc337247c978add1
 *Matching on a Domain Name with IPv4 Resolution*
 
 ```
-[domain-name:value = 'www.5z8.info' AND domain-name:resolves_to_refs[*].value = '198.51.100.1/32']
+[domain-name:value = 'www.example.net' AND domain-name:resolves_to_refs[*].value = '198.51.100.1/32']
 ```
 \
 *Matching on a URL*
@@ -12735,7 +12735,7 @@ AND [file:hashes.'SHA-256' = 'aec070645fe53ee3b3763059376134f058cc337247c978add1
 *Matching on a Windows Registry Key*
 
 ```
-[windows-registry-key:key = 'HKEY_CURRENT_USER\\Software\\CryptoLocker\\Files' OR windows-registry-key:key = 'HKEY_CURRENT_USER\\Software\\Microsoft\\CurrentVersion\\Run\\CryptoLocker_0388']
+[windows-registry-key:key = 'HKEY_CURRENT_USER\\Software\\GarnetDue\\Files' OR windows-registry-key:key = 'HKEY_CURRENT_USER\\Software\\Microsoft\\CurrentVersion\\Run\\GarnetDue_0388']
 ```
 \
 *Matching on a File with a set of properties*
@@ -14145,7 +14145,7 @@ This is a non-exhaustive, open vocabulary that covers common programming languag
 The indicator type vocabulary is currently used in the following SDO(s):
 - Indicator
 
-Indicator type is an open vocabulary used to categorize Indicators. It is intended to be high-level to promote consistent practices. Indicator types should not be used to capture information that can be better captured via related Malware or Attack Pattern objects. It is better to link an Indicator to a Malware object describing Poison Ivy rather than simply providing a type or label of "poison-ivy".
+Indicator type is an open vocabulary used to categorize Indicators. It is intended to be high-level to promote consistent practices. Indicator types should not be used to capture information that can be better captured via related Malware or Attack Pattern objects. It is better to link an Indicator to a Malware object describing Vellum Tide rather than simply providing a type or label of "vellum-tide".
 
 <table border="1" cellspacing="0" cellpadding="6" width="100%">
   <tr>
@@ -16982,7 +16982,7 @@ This following relationship summary table is provided as a convenience. If there
     "malware_types": [
       "bot"
     ],
-    "name": "IMDDOS"
+    "name": "Kite Ember"
   },
   {
     "type": "relationship",
@@ -17037,7 +17037,7 @@ This following relationship summary table is provided as a convenience. If there
     "malware_types": [
       "bot"
     ],
-    "name": "Asprox"
+    "name": "Paper Rook"
   },
   {
     "type": "relationship",
@@ -17249,7 +17249,7 @@ This following relationship summary table is provided as a convenience. If there
     "id": "malware--0c7b5b88-8ff7-4a4d-aa9d-feb398cd0061",
     "created": "2016-05-12T08:17:27.000Z",
     "modified": "2016-05-12T08:17:27.000Z",
-    "name": "SpyEye",
+    "name": "Mint Quarry",
     "is_family": false,
     "malware_types": [
       "trojan"
@@ -17333,8 +17333,8 @@ This example adds the properties **rank** and **toxicity** to the <span class="s
     "id": "indicator--e97bfccf-8970-4a3c-9cd1-5b5b97ed5d0c",
     "created": "2014-02-20T09:16:08.989000Z",
     "modified": "2014-02-20T09:16:08.989000Z",
-    "name": "File hash for Poison Ivy variant",
-    "description": "This file hash indicates that a sample of Poison Ivy is present.",
+    "name": "File hash for Vellum Tide variant",
+    "description": "This file hash indicates that a sample of Vellum Tide is present.",
     "labels": [
       "malicious-activity"
     ],

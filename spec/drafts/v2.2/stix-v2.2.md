@@ -4309,7 +4309,7 @@ Relationships are not restricted to those listed below. Relationships can be cre
     "modified": "2016-05-09T08:17:27.000Z",
     "relationship_type": "consists-of",
     "source_ref": "infrastructure--38c47d93-d984-4fd9-b87b-d69d0841628d",
-    "target_ref": "ipv4-addr--84445275-e371-444b-baea-ac7d07a180fd"
+    "target_ref": "ipv4-addr--00f9d910-8d7b-53ca-abee-e556984ba08a"
   },
   {
     "type": "ipv4-addr",

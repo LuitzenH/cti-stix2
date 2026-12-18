@@ -4320,7 +4320,7 @@ Relationships are not restricted to those listed below. Relationships can be cre
   {
     "type": "ipv4-addr",
     "spec_version": "2.2",
-    "id": "ipv4-addr--055987b7-7d94-5326-8e20-c3dad8241976",
+    "id": "ipv4-addr--00f9d910-8d7b-53ca-abee-e556984ba08a",
     "value": "198.51.100.4"
   }
 ]
